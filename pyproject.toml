@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "canonika"
+version = "0.1.0"
+description = "SDK oficial da Canonika - Dados canonicos do Brasil"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Canonika", email = "dev@canonika.com.br" }]
+keywords = ["canonika", "cnpj", "cep", "ncm", "mdm", "brazilian-data", "autocomplete", "enrich"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = ["httpx>=0.27"]
+
+[project.optional-dependencies]
+polars = ["polars>=0.20"]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23", "respx>=0.21"]
+
+[project.urls]
+Homepage = "https://developer.canonika.com.br"
+Repository = "https://github.com/canonika/python"
+Issues = "https://github.com/canonika/python/issues"
